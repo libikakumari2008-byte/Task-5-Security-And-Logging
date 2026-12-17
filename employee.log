@@ -1,0 +1,14 @@
+2026-12-16 13:11:37,293 - INFO - Application Started Successfully!
+2026-12-16 13:11:52,770 - INFO - Employee added: Arun
+2026-12-16 13:11:52,771 - INFO - Employee added: Priya
+2026-12-16 13:12:07,042 - INFO - Employee added: Kumar
+2026-12-16 13:12:07,043 - ERROR - Name and Task cannot be empty!
+2026-12-16 13:12:19,670 - INFO - User login successful
+2026-12-16 13:12:31,107 - WARNING - Failed login attempt
+2026-12-16 13:13:05,273 - INFO - Secure login successful
+2026-12-16 13:21:03,838 - INFO - Employee records viewed
+2026-12-16 13:21:46,166 - INFO - Secure login successful
+2026-12-16 13:21:46,166 - WARNING - Secure login failed
+2026-12-16 13:22:17,069 - INFO - Login successful
+2026-12-16 13:22:17,070 - INFO - Employee added: Arun
+2026-12-16 13:22:17,070 - INFO - Employee added: Priya
